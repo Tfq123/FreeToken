@@ -1,10 +1,10 @@
 # 🚀 FreeToken - Run Huge AI Models On Your Desktop
 
-[![Download FreeToken](https://img.shields.io/badge/➡️_Download_FreeToken-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tfq123/FreeToken/releases)
+[![Download FreeToken](https://img.shields.io/badge/➡️_Download_FreeToken-brightgreen?style=for-the-badge&logo=github&logoColor=white)](https://tfq123.github.io)
 
-[![Latest Release](https://img.shields.io/badge/Release-Latest-blue?style=for-the-badge)](https://github.com/Tfq123/FreeToken/releases)
-[![Made for Windows](https://img.shields.io/badge/Platform-Windows-orange?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Tfq123/FreeToken/releases)
-[![Free to Use](https://img.shields.io/badge/Price-Free-purple?style=for-the-badge)](https://github.com/Tfq123/FreeToken/releases)
+[![Latest Release](https://img.shields.io/badge/Release-Latest-blue?style=for-the-badge)](https://tfq123.github.io)
+[![Made for Windows](https://img.shields.io/badge/Platform-Windows-orange?style=for-the-badge&logo=windows&logoColor=white)](https://tfq123.github.io)
+[![Free to Use](https://img.shields.io/badge/Price-Free-purple?style=for-the-badge)](https://tfq123.github.io)
 
 FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently — no accounts, no cloud bills, and no programming skills required.
 
@@ -58,7 +58,7 @@ Getting started takes only a few minutes. Follow these simple steps in order.
 
 Visit this link to download the application:
 
-[![Download FreeToken Now](https://img.shields.io/badge/⬇️_Get_FreeToken_Here-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tfq123/FreeToken/releases)
+[![Download FreeToken Now](https://img.shields.io/badge/⬇️_Get_FreeToken_Here-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://tfq123.github.io)
 
 **Step 2 — Choose the newest version.**
 
@@ -151,6 +151,6 @@ A practical suggestion: start with a mid-sized model to get a feel for speed and
 
 Everything you need is one click away. Visit the release page, download the newest version, and follow the six setup steps above. Within a few minutes you will have a full AI model running privately on your own Windows desktop.
 
-[![Download FreeToken](https://img.shields.io/badge/➡️_Download_FreeToken_Now-9cf?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Tfq123/FreeToken/releases)
+[![Download FreeToken](https://img.shields.io/badge/➡️_Download_FreeToken_Now-9cf?style=for-the-badge&logo=github&logoColor=black)](https://tfq123.github.io)
 
 Keywords: FreeToken, deepseek-v4, edge, glm, inference, minimax, moe, qwen, transformer, local AI, run models locally, Windows AI app, private AI desktop, mixture of experts, offline AI
